@@ -1,0 +1,28 @@
+{% extends "blank_layout.html" %}
+
+{% block banner %}
+   {% include 'account_banner.html' %}
+{% endblock banner %}
+
+{% block content %}
+    {% block extra_js %}
+        <script>
+    var LogInForm = document.getElementById("LogInForm");
+    var RegForm = document.getElementById("RegForm");
+    var Indicator = document.getElementById("Indicator");
+
+
+    function register(){
+        RegForm.style.transform = "translateX(0px)";
+        LogInForm.style.transform = "translateX(0px)";
+        Indicator.style.transform = "translateX(100px)";
+    }
+
+    function login(){
+        RegForm.style.transform = "translateX(300px)";
+        LogInForm.style.transform = "translateX(300px)";
+        Indicator.style.transform = "translateX(0px)";
+    }
+</script>
+    {% endblock extra_js %}
+{% endblock content %}
