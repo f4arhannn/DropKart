@@ -24,6 +24,7 @@ def show_account(request):
                     password=password
                 )
                 Customer.objects.create(
+
                     user=user,
                     name=username,
                     phone=phone,
